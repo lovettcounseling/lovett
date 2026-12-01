@@ -1,23 +1,25 @@
 # Lovett Counseling & Consulting
 
-> Trauma-informed therapy and consulting for individuals, couples, and organizations.
+> Trauma-informed therapy for adults and couples, consultation for families supporting a loved one through mental illness, substance use, or incarceration, and training for organizations.
 > Whitney Lovett, MA, LPC, CCTP. Denver, Colorado. Telehealth across Colorado.
 
 ## About
 
-Whitney Lovett is a Licensed Professional Counselor (MA, LPC) and Certified Clinical Trauma Professional (CCTP) practicing in Denver, Colorado. Fifteen-plus years of clinical, educational, and community experience. Her approach is collaborative, relational, trauma-informed, and systems-aware, built on the belief that people heal when they feel seen and safe, and when nobody is rushing them.
+Whitney Lovett is a Licensed Professional Counselor (MA, LPC) and Certified Clinical Trauma Professional (CCTP) practicing in Denver, Colorado. Sixteen years in behavioral health: community mental health, treatment programs, clinical leadership, and building a reentry behavioral health program for people returning from incarceration. Her approach is collaborative, relational, trauma-informed, and systems-aware, built on the belief that people heal when they feel seen and safe, and when nobody is rushing them.
 
 The practice serves:
 - Adults carrying trauma, anxiety, burnout, chronic stress, life transitions, grief, and disconnection
 - Couples working on communication, emotional reconnection, conflict, and relational patterns
+- Families supporting a loved one through a psychiatric hospitalization, substance use treatment, serious mental illness, or incarceration (consultation, planning, and support; family therapy available)
 - Schools, organizations, and helping professionals seeking trauma-informed consulting and training
 
 ## Services
 
-- [All Services](https://lovettcounselingandconsulting.com/services): Overview of individual therapy, couples therapy, and consulting & training.
+- [All Services](https://lovettcounselingandconsulting.com/services): Overview of individual therapy, couples therapy, family consultation, and consulting & training.
 - [Individual Therapy](https://lovettcounselingandconsulting.com/individual-therapy): Trauma-informed therapy for adults. 50-min sessions, $175. Sliding scale available; superbills provided for out-of-network reimbursement.
 - [Couples Therapy](https://lovettcounselingandconsulting.com/couples-therapy): Trauma-informed couples work focused on communication, reconnection, conflict, and underlying relational patterns. 60-min sessions, $200.
 - [Trauma Therapy](https://lovettcounselingandconsulting.com/trauma-therapy): Trauma therapy in Denver and by secure video anywhere in Colorado. Paced work; clients are never asked to retell the worst of it before they choose to. CCTP-certified. $175 per 50-minute session.
+- [Family Consultation](https://lovettcounselingandconsulting.com/family-consultation): Scheduled consultation for the people around someone in a psychiatric hospital, a treatment program, a jail, or a long stretch of untreated illness. Explains what the diagnosis and the levels of care mean, what the options are, how to help without enabling, and what to do next. In person in Denver or by video. Not a crisis service. Fee discussed before booking.
 - [Online Therapy in Colorado](https://lovettcounselingandconsulting.com/online-therapy-colorado): All sessions are secure video. Individuals and couples anywhere in Colorado, including the Denver metro, Colorado Springs, Fort Collins, Boulder, and rural areas. Clients must be in Colorado during sessions.
 - [Consulting & Training](https://lovettcounselingandconsulting.com/consulting): Trauma-informed care training, burnout and compassion fatigue, mental health education, organizational wellness, communication and conflict, staff support and debriefs for schools, nonprofits, healthcare teams, and helping professionals. By inquiry.
 
@@ -35,6 +37,9 @@ The practice serves:
 
 RSS: https://lovettcounselingandconsulting.com/feed.xml
 
+- [Inpatient, Residential, PHP, IOP: What the Levels of Care Actually Mean](https://lovettcounselingandconsulting.com/levels-of-care-explained): Plain-language guide to the levels of behavioral health care, how long each lasts, where insurance pushes back, and what to ask.
+- [When Someone You Love Is in a Psychiatric Hospital: What Happens Next](https://lovettcounselingandconsulting.com/when-someone-you-love-is-hospitalized): The 72-hour hold, release of information, the discharge meeting, and the first week home.
+- [Coming Home After Jail or Prison: How to Help Without Losing Yourself](https://lovettcounselingandconsulting.com/coming-home-after-incarceration): The first ninety days after release, boundaries that hold, and the difference between support and carrying it all.
 - [How Trauma Shows Up in Relationships](https://lovettcounselingandconsulting.com/how-trauma-shows-up-in-relationships): How trauma shows up between partners (shutting down, scanning for signs, needing a say in small things, pulling away after closeness), what helps each partner, and where couples therapy fits.
 - [When Help Has Hurt Before](https://lovettcounselingandconsulting.com/when-help-has-hurt-before): For people who learned the hard way that asking for help can cost you. What trauma-informed therapy should look like when institutions have already let you down.
 - [When Someone Else Decided You Should Be Here](https://lovettcounselingandconsulting.com/when-someone-else-decided-you-should-be-here): What therapy is like when a court, an employer, or a family member is the reason you're going, and what a therapist can and can't report back.
