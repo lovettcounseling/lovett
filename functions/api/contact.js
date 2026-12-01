@@ -33,6 +33,7 @@ const PRACTICE_EMAIL = 'lovettcounselingandconsulting@gmail.com';
 const TOPICS = {
   individual: 'Individual therapy',
   couples: 'Couples therapy',
+  family: 'Family consultation',
   consulting: 'Consulting or training',
   other: 'Something else',
 };
