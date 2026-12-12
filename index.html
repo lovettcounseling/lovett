@@ -514,41 +514,41 @@
     <div class="container">
       <div class="content-narrow" style="text-align:center; max-width:680px;">
         <span class="section-label">Plain-language guides</span>
-        <h2>The questions families ask at 11&nbsp;PM.</h2>
-        <p style="font-size:1.05rem; margin-top:1rem;">Written for the person searching their phone in a hospital parking lot. No jargon, no hedging.</p>
+        <h2>The questions people ask at 11&nbsp;PM.</h2>
+        <p style="font-size:1.05rem; margin-top:1rem;">Written for the person searching their phone in a hospital parking lot, or at the kitchen table after everyone is asleep. No jargon, no hedging.</p>
       </div>
-      <div class="blog-grid" style="margin-top:2.5rem;">
-        <a href="/levels-of-care-explained" class="post-card">
-          <div class="post-card-media sage has-photo">
-            <picture><source srcset="images/Steps.webp" type="image/webp"><img src="images/Steps.jpg" alt="Concrete steps against a plaster wall in dappled afternoon light." class="post-card-photo" loading="lazy" decoding="async"></picture>
+      <div class="blog-grid" id="latest-posts" style="margin-top:2.5rem;">
+        <a href="/when-an-adult-you-love-refuses-treatment" class="post-card">
+          <div class="post-card-media clay has-photo">
+            <picture><source srcset="images/Sanctuary.webp" type="image/webp"><img src="images/Sanctuary.jpg" alt="A warm earthen room with a wooden chair, pampas grass in jute baskets, and arched window." class="post-card-photo" loading="lazy" decoding="async"></picture>
             <span class="post-card-cat">For Families</span>
-            <h3>Inpatient, Residential, PHP, IOP: What the Levels of Care Actually Mean</h3>
+            <h3>When an Adult You Love Refuses Mental Health Treatment: What Families in Colorado Can Do</h3>
           </div>
           <div class="post-card-body">
-            <p>Four words that get said to families like they should already know them. What each one means, who it is for, and what to ask.</p>
-            <span class="post-meta">7 min read</span>
+            <p>What Colorado law allows, when a 72-hour hold applies, who to call, and what works better than arguing about it.</p>
+            <span class="post-meta">December 12, 2026</span>
           </div>
         </a>
-        <a href="/when-someone-you-love-is-hospitalized" class="post-card">
-          <div class="post-card-media peach has-photo">
-            <picture><source srcset="images/Sill.webp" type="image/webp"><img src="images/Sill.jpg" alt="Morning sun through a kitchen window above the sink, a small vase of dried flowers on the sill." class="post-card-photo" loading="lazy" decoding="async"></picture>
-            <span class="post-card-cat">For Families</span>
-            <h3>When Someone You Love Is in a Psychiatric Hospital: What Happens Next</h3>
+        <a href="/how-long-does-trauma-therapy-take" class="post-card">
+          <div class="post-card-media sage has-photo">
+            <picture><source srcset="images/Prints.webp" type="image/webp"><img src="images/Prints.jpg" alt="Whitney Lovett sorting art prints on a wood floor, one of them titled Over Thinkers." class="post-card-photo" loading="lazy" decoding="async"></picture>
+            <span class="post-card-cat">Trauma</span>
+            <h3>How Long Does Trauma Therapy Take? An Honest Answer From a Denver Trauma Therapist</h3>
           </div>
           <div class="post-card-body">
-            <p>The hold, the discharge meeting, the plan that gets handed over in the parking lot, and what to do in the first week home.</p>
-            <span class="post-meta">8 min read</span>
+            <p>A few months for some people, a year or more for others. What decides the timeline and how to tell it's working.</p>
+            <span class="post-meta">December 12, 2026</span>
           </div>
         </a>
         <a href="/coming-home-after-incarceration" class="post-card">
-          <div class="post-card-media sage has-photo">
+          <div class="post-card-media peach has-photo">
             <picture><source srcset="images/Clearing.webp" type="image/webp"><img src="images/Clearing.jpg" alt="Morning sun across a green clearing between trees." class="post-card-photo" loading="lazy" decoding="async"></picture>
             <span class="post-card-cat">For Families</span>
             <h3>Coming Home After Jail or Prison: How to Help Without Losing Yourself</h3>
           </div>
           <div class="post-card-body">
             <p>What the first ninety days usually look like, where families get stuck, and the difference between support and carrying it all.</p>
-            <span class="post-meta">8 min read</span>
+            <span class="post-meta">November 20, 2026</span>
           </div>
         </a>
       </div>
@@ -644,6 +644,41 @@
   </div>
 </footer>
 
+<script>
+/* Home page: show the three newest journal posts from the RSS feed.
+   The cards in the HTML are the fallback if the feed can't be read. */
+(function(){
+  var grid=document.getElementById('latest-posts'); if(!grid||!window.fetch||!window.DOMParser) return;
+  fetch('/feed.xml').then(function(r){return r.ok?r.text():Promise.reject();}).then(function(t){
+    var doc=new DOMParser().parseFromString(t,'application/xml');
+    var items=[].slice.call(doc.querySelectorAll('item')).map(function(it,n){
+      var g=function(k){var e=it.querySelector(k);return e?e.textContent.trim():'';};
+      var enc=it.querySelector('enclosure');
+      return {n:n,title:g('title'),link:g('link'),desc:g('description'),cat:g('category'),date:new Date(g('pubDate')),img:enc?enc.getAttribute('url'):''};
+    }).filter(function(p){return p.title&&p.link&&p.img&&!isNaN(p.date);});
+    items.sort(function(a,b){return (b.date-a.date)||(a.n-b.n);});
+    items=items.slice(0,3); if(items.length<3) return;
+    var tones=['clay','sage','peach'], frag=document.createDocumentFragment();
+    items.forEach(function(p,i){
+      var a=document.createElement('a'); a.className='post-card'; a.href=new URL(p.link).pathname;
+      var media=document.createElement('div'); media.className='post-card-media '+tones[i]+' has-photo';
+      var pic=document.createElement('picture'), src=document.createElement('source'), img=document.createElement('img');
+      var path=new URL(p.img).pathname;
+      src.type='image/webp'; src.srcset=path.replace(/\.(jpe?g|png)$/i,'.webp');
+      img.src=path; img.alt=''; img.className='post-card-photo'; img.loading='lazy'; img.decoding='async';
+      pic.appendChild(src); pic.appendChild(img); media.appendChild(pic);
+      if(p.cat){var c=document.createElement('span'); c.className='post-card-cat'; c.textContent=p.cat; media.appendChild(c);}
+      var h=document.createElement('h3'); h.textContent=p.title; media.appendChild(h);
+      var body=document.createElement('div'); body.className='post-card-body';
+      var d=document.createElement('p'); d.textContent=p.desc; body.appendChild(d);
+      var m=document.createElement('span'); m.className='post-meta';
+      m.textContent=p.date.toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}); body.appendChild(m);
+      a.appendChild(media); a.appendChild(body); frag.appendChild(a);
+    });
+    grid.textContent=''; grid.appendChild(frag);
+  }).catch(function(){});
+})();
+</script>
 <script src="js/main.js?v=20260901" defer></script>
 </body>
 </html>

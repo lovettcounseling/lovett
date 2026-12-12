@@ -245,3 +245,8 @@ The cleanest path: change the GoDaddy nameservers to Cloudflare's. Cloudflare te
 Cloudflare is free, fast, and the analytics they provide for free are excellent.
 
 Anything else, just say the word.
+
+
+## Home page "latest posts" (December 2026)
+
+The three post cards on the home page are filled in from `feed.xml` when the page loads, newest first. To make a new post show up on the home page, add it to `feed.xml` (title, link, category, pubDate, description, enclosure image). Nothing in `index.html` needs to change. The cards written into `index.html` are only a fallback.
