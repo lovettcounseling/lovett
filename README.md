@@ -51,6 +51,8 @@ Sign in to https://accounts.google.com/signup and create the practice's working 
 
 ### 2. Set up EmailJS so the contact form delivers (10 min)
 
+> Legacy. The form moved to Resend in November 2026 (see the top of this file), and `emailjs-template.html` was removed in December 2026.
+
 1. Sign up at https://www.emailjs.com/ — the free tier covers 200 emails/month, plenty to start.
 2. **Email Services** → **Add New Service** → choose **Gmail** → connect the new gmail account.
 3. **Email Templates** → **Create New Template**:
@@ -126,7 +128,6 @@ outputs/
 ├─ faq.html
 ├─ fees.html
 ├─ contact.html             EmailJS-wired form
-├─ emailjs-template.html    Paste-ready branded HTML email for the EmailJS dashboard
 ├─ css/styles.css           Single CSS file — all design tokens at top
 ├─ js/main.js               Scroll parallax, mobile menu, FAQ accordion, form validation
 ├─ images/                  All photos + headshot
