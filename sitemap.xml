@@ -6,7 +6,7 @@
 
   <url>
     <loc>https://lovettcounselingandconsulting.com/</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.00</priority>
   </url>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://lovettcounselingandconsulting.com/family-consultation</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://lovettcounselingandconsulting.com/when-someone-you-love-is-hospitalized</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.70</priority>
   </url>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://lovettcounselingandconsulting.com/trauma-therapy</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
@@ -70,7 +70,7 @@
 
   <url>
     <loc>https://lovettcounselingandconsulting.com/about</loc>
-    <lastmod>2026-11-20</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.80</priority>
   </url>
@@ -99,7 +99,7 @@
 
   <url>
     <loc>https://lovettcounselingandconsulting.com/blog</loc>
-    <lastmod>2026-11-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -186,5 +186,17 @@
     <lastmod>2026-10-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://lovettcounselingandconsulting.com/when-an-adult-you-love-refuses-treatment</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
+  </url>
+  <url>
+    <loc>https://lovettcounselingandconsulting.com/how-long-does-trauma-therapy-take</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.70</priority>
   </url>
 </urlset>
